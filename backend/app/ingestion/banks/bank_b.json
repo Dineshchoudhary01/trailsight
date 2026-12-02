@@ -1,0 +1,19 @@
+{
+    "name": "bank_b",
+    "columns": {
+        "date": "Date",
+        "narration": "Description",
+        "debit": "Debit",
+        "credit": "Credit",
+        "balance": "Balance"
+    },
+    "meta": {
+        "holder_label": "Account Holder:",
+        "account_label": "Account No:",
+        "opening_label": "Opening Balance:"
+    },
+    "date_formats": [
+        "%d-%b-%Y %H:%M:%S"
+    ],
+    "timezone": "Asia/Kolkata"
+}

@@ -1,0 +1,23 @@
+{
+    "name": "bank_a",
+    "columns": {
+        "date": "Txn Date",
+        "time": "Txn Time",
+        "narration": "Narration",
+        "debit": "Withdrawal Amt.",
+        "credit": "Deposit Amt.",
+        "balance": "Closing Balance"
+    },
+    "meta": {
+        "holder_label": "Account Holder:",
+        "account_label": "Account No:",
+        "opening_label": "Opening Balance:"
+    },
+    "date_formats": [
+        "%d/%m/%Y"
+    ],
+    "time_formats": [
+        "%H:%M:%S"
+    ],
+    "timezone": "Asia/Kolkata"
+}

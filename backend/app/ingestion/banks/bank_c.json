@@ -1,0 +1,19 @@
+{
+    "name": "bank_c",
+    "columns": {
+        "date": "Value Date",
+        "narration": "Particulars",
+        "amount": "Amount",
+        "drcr": "Dr/Cr",
+        "balance": "Balance"
+    },
+    "meta": {
+        "holder_label": "Account Holder:",
+        "account_label": "Account No:",
+        "opening_label": "Opening Balance:"
+    },
+    "date_formats": [
+        "%Y-%m-%d %H:%M"
+    ],
+    "timezone": "Asia/Kolkata"
+}
